@@ -17,7 +17,7 @@ Beyond firmware development, I have experience in **hardware design**, including
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/JoseLuis-Figueroa/Reusable-Peripheral-Drivers">Reusable Peripheral Drivers in C</a></h3>
+      <h3><a href="https://github.com/JoseLuis-Figueroa/Reusable-Peripheral-Drivers">STM32F4 Reusable Peripheral Drivers in C</a></h3>
       <p>
          Demonstrates reusable peripheral driver development for STM32F4; 
          with a strong focus on modularity, scalability, and reusability.
@@ -33,7 +33,7 @@ Beyond firmware development, I have experience in **hardware design**, including
       </p>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/JoseLuis-Figueroa/Reusable-Peripheral-Drivers-CPlusPlus">Reusable Peripheral Drivers in C++</a></h3>
+      <h3><a href="https://github.com/JoseLuis-Figueroa/Reusable-Peripheral-Drivers-CPlusPlus">STM32F4 Reusable Peripheral Drivers in C++</a></h3>
       <p>
          Showcases reusable peripheral driver development using modern
          C++ and template metaprogramming. The drivers leverage compile-time
@@ -49,9 +49,9 @@ Beyond firmware development, I have experience in **hardware design**, including
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/JoseLuis-Figueroa/FRDM-MCXC444-GPIO-Driver/tree/main">FRDM-MCXC444 GPIO Driver</a></h3>
+      <h3><a href="https://github.com/JoseLuis-Figueroa/FRDM-MCXC444-GPIO-Driver/tree/main">MCXC Reusable Peripheral Drivers in C</a></h3>
       <p>
-         Demonstrates a reusable GPIO driver with NXP MCX. The project follows 
+         Demonstrates reusable drivers with NXP MCXC. The project follows 
          the same reusable architecture used in previous STM32-based   
          implementations, enabling scalability and portability across
          different microcontroller vendors.
